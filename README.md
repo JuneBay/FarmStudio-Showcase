@@ -110,4 +110,4 @@ Running continuously for **3+ years** at **$0/month**.
 - **Profile**: [github.com/JuneBay](https://github.com/JuneBay)
 - **LinkedIn**: [linkedin.com/in/junebay](https://linkedin.com/in/junebay)
 
-- **Web**: [macrobay.kr](https://macrobay.kr)
+- **Web**: [work.macrobay.kr](https://work.macrobay.kr)
