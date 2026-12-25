@@ -2,9 +2,8 @@
 
 **Project:** FarmStudio (IoT Smart Farm Monitoring System)
 **Role:** IoT Systems Developer
-**Period:** Jan 2023 - Present
+**Farm records:** Oct 2024 - Nov 2025
 **Repository:** Private
-**Local Path:** `c:\JoonBae_Works\FarmStudioDataCollector\`
 
 ---
 
@@ -14,7 +13,7 @@ A **serverless IoT monitoring system** managing remote farms (100km+ away) using
 
 **Core Value:**
 - **Remote Ops:** Real-time monitoring of farms 100km+ away
-- **Unmanned:** "Set-and-forget" weekend setup for continuous weekly operation
+- **Unmanned:** weekend setup, readings collected through the week
 - **Cost Efficiency:** $0 server cost via Email-as-Backend architecture
 - **Maintenance:** Zero-touch maintenance via OTA firmware updates
 
@@ -32,7 +31,7 @@ A **serverless IoT monitoring system** managing remote farms (100km+ away) using
 - **OTA Updates:** Remote firmware updates without site visits
 - **Data Backup:** Email inbox serves as a persistent backup
 - **Self-Healing Data:** Regex normalization + Time-series interpolation for error recovery
-- **Multi-Device:** Concurrent management of 5+ ESP32 devices
+- **Multi-Device:** 3 ESP32 sensor units and 2 camera units
 
 ### 3. Cost Reduction
 - **$0 Server Cost:** Replaced cloud IoT brokers with Gmail SMTP/IMAP
@@ -125,7 +124,7 @@ A **serverless IoT monitoring system** managing remote farms (100km+ away) using
 ### 3. Data Fragility
 **Problem:** Sensor errors and string corruption.
 **Solution:** Implemented Self-Healing Data (Regex + Interpolation).
-**Result:** Continuous data streams despite hardware glitches.
+**Result:** Usable data despite occasional sensor errors.
 
 ### 4. Remote Maintenance
 **Problem:** 100km distance makes physical debugging impossible.
@@ -147,4 +146,3 @@ A **serverless IoT monitoring system** managing remote farms (100km+ away) using
 
 ## 📁 Technical Documents
 - **Repository:** Private
-- **Local Path:** `c:\JoonBae_Works\FarmStudioDataCollector\`

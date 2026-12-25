@@ -20,21 +20,20 @@
 
 ## Overview
 
-Serverless IoT data collection system for remote farm monitoring. Collects sensor and image data from 5 ESP32 devices located 100km+ away, using email (SMTP/IMAP) as the data transport layer — no dedicated server infrastructure.
+Serverless IoT data collection system for remote farm monitoring. Collects sensor and image data from a farm 100km+ away with 3 ESP32 sensor units (farm and indoor) and 2 camera units, using email (SMTP/IMAP) as the data transport layer — no dedicated server infrastructure.
 
-Running continuously for **3+ years** at **$0/month**.
+It logged about 4,900 temperature/humidity and 4,400 water-temperature readings on our own farm from **October 2024 to November 2025**, with gaps.
 
 ### At a Glance
 
 | Item | Detail |
 |------|--------|
-| **Devices** | 5 ESP32 modules |
+| **Devices** | 3 ESP32 sensor units, 2 camera units |
 | **Distance** | 100km+ remote |
 | **Transport** | SMTP/IMAP (email-based pipeline) |
 | **Server Cost** | $0/month |
-| **Uptime** | 3+ years continuous |
+| **Records** | Oct 2024 – Nov 2025, with gaps (longest 26 days) |
 | **Data Reliability** | High delivery reliability |
-| **Status** | Production, actively running |
 
 ---
 
@@ -42,11 +41,11 @@ Running continuously for **3+ years** at **$0/month**.
 
 ```
 ┌──────────────┐     SMTP      ┌──────────────┐
-│  ESP32 #1    │──────────────▶│              │
-│  ESP32 #2    │──────────────▶│   Gmail      │
-│  ESP32 #3    │──────────────▶│   (SMTP)     │
-│  ESP32 #4    │──────────────▶│              │
-│  ESP32 #5    │──────────────▶│              │
+│  Sensor 1    │──────────────▶│              │
+│  Sensor 2    │──────────────▶│   Gmail      │
+│  Sensor 3    │──────────────▶│   (SMTP)     │
+│  Camera 1    │──────────────▶│              │
+│  Camera 2    │──────────────▶│              │
 └──────────────┘               └──────┬───────┘
                                       │ IMAP
                                ┌──────▼───────┐
@@ -77,7 +76,7 @@ Running continuously for **3+ years** at **$0/month**.
 - Email as asynchronous, resilient data transport
 - Store-and-forward: data survives network outages automatically
 - No server to maintain, no database to manage
-- Result: **$0/month infrastructure** for 3+ years
+- Result: no separate collection server to pay for
 
 ### Self-Healing Data Pipeline
 - Regex normalization handles inconsistent sensor output formats
